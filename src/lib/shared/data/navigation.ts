@@ -1,32 +1,25 @@
 const navigation = [
 	{
-		title: 'O projekcie',
-		link: '#about'
+		title: '❥ O turnieju',
+		anchor: '#about'
 	},
+	// ⬢ ▰ ◆ ❖ ⬟ ✦
 	{
-		title: 'Misja',
-		link: '#mission'
+		title: '▰ Rozkład',
+		anchor: '#schedule'
 	},
 	// {
-	// 	title: 'Lorem Ipsum',
-	// 	link: '/'
+	// 	title: '⬤ Organizator',
+	// 	anchor: '#org'
 	// },
 	{
-		title: 'Lista gier',
-		link: '#boardgames'
-	},
+		title: '✿ F.A.Q.',
+		anchor: '#faq'
+	}
 	// {
-	// 	title: 'Lorem Ipsum',
-	// 	link: '/'
+	// 	title: '',
+	// 	anchor: '/'
 	// },
-	{
-		title: 'F.A.Q.',
-		link: '#faq'
-	},
-	// {
-	// 	title: 'Lorem Ipsum',
-	// 	link: '/'
-	// }
 ];
 
 export default navigation;

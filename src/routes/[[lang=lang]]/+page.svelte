@@ -1,91 +1,54 @@
 <script lang="ts">
-	import { boardgamesList, categories } from '$sharedData';
-	import { LineDivider, SmallContaciDivider } from '$sharedUi';
-	import {
-		About,
-		TagsLine,
-		Faq,
-		Features,
-		BoardgamesList,
-		OurMission
-	} from '$widgetsLanding';
+	import {} from '$sharedData';
+	import {} from '$sharedUi';
+	import { Header, Footer, Hero, About, FreeBlock, Faq, Schedule, Gallery } from '$widgetsLanding';
 	// import { SEO } from '$sharedUtils';
-	// import {
-	// 	LinkinBio,
-	// 	Services,
-	// 	TagsLine,
-	// 	About,
-	// 	Gallery,
-	// 	Stats,
-	// 	Faq,
-	// 	FullWidthBanner,
-	// 	Features,
-	// 	Instructions,
-	// 	PleaseEnterPassword,
-	// 	BestBoardgames,
-	// 	Blog,
-	// 	ColourfulSection,
-	// 	ContactForm,
-	// 	BoardgamesList,
-	// 	Price,
-	// 	Team,
-	// 	FreeFirst,
-	// 	OurMission
-	// } from '$widgetsLanding';
 </script>
 
 <svelte:head>
-	<title>Puzzle Management | Home </title>
+	<title>| Home</title>
 	<meta name="description" content="" />
 </svelte:head>
 
 <!-- <SEO title="Home" /> -->
 
-<TagsLine />
+<Header />
 
-<About {categories}/>
+<Hero />
 
-<!-- <Stats /> -->
+<!-- <FreeBlock /> -->
 
-<LineDivider />
+<About />
 
-<OurMission />
+<!-- <div id="ticket-info" class="section auto-height">
+	<div class="title-wrapper">
+		<h2 class="h2">
+			2 <span class="span">o</span>2 <span class="span">o</span> f <span class="span">e</span>stiv
+			<span class="span">a</span>l <span class="span"></span>
+			<span class="span"></span>
+		</h2>
+	</div>
+	<div class="video-wrapper">
+		<div style="padding-top:56.17021276595745%" class="w-embed-youtubevideo vid">
+			<iframe
+				src="https://www.youtube.com/embed/shrloNjh2SA?rel=0&controls=1&autoplay=0&mute=0&start=0"
+				frameborder="0"
+				style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:auto"
+				allow="autoplay; encrypted-media"
+				allowfullscreen=""
+				title="121 FESTIVAL 2020"
+			></iframe>
+		</div>
+	</div>
+</div> -->
 
-<LineDivider />
+<Schedule />
 
-<Features {categories}/>
-
-<SmallContaciDivider />
-
-<!-- <LineDivider /> -->
-
-<BoardgamesList {categories} />
-
-<!-- <ColourfulSection /> -->
-<!-- <BestBoardgames /> -->
 <!-- <Gallery /> -->
-<!-- <BestBoardgames /> -->
-<!-- <Price /> -->
-<!-- <BigContaciDivider /> -->
-<!-- <Services /> -->
-<LineDivider />
 
 <Faq />
 
-<!-- <Team /> -->
-
-<!-- <FreeFirst /> -->
-
-<!-- <FullWidthBanner /> -->
-
-<!-- <ContactForm /> -->
-
-<!-- <Instructions /> -->
-
-<!-- <PleaseEnterPassword /> -->
-
-<!-- <LinkinBio /> -->
-
+<Footer />
 
 <style lang="postcss">
 </style>

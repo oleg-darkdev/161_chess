@@ -1,21 +1,20 @@
 <script lang="ts">
-	import { Header, Footer } from '$widgetsLanding';
-	import { navigation, categories, boardgamesList } from '$sharedData';
+	// import { Header, Footer } from '$widgetsLanding';
+	// import { navigation, categories, boardgamesList } from '$sharedData';
 	import '../../../app/app.css';
 
 	let { children } = $props();
 </script>
 
-<div class="page-wrapper">
-	<Header {navigation} {boardgamesList}/>
+<!-- <div class="page-wrapper"> -->
+<!-- <Header {navigation} {boardgamesList}/> -->
 
-	<main>
-		{@render children()}
-	</main>
-
-	<Footer {navigation} {categories}/>
+<div class='body'>
+	{@render children()}
 </div>
-<div class="bg-gradient"></div>
+
+<!-- <Footer {navigation} {categories}/> -->
+<!-- </div> -->
 
 <style lang="postcss">
 </style>
