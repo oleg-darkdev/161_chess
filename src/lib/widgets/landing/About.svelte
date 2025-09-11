@@ -80,8 +80,9 @@
 		<div class="info-content-parent">
 			<p class="p">
 				W dniu turnieju odbędzie się koncert. <strong>
-					Zwycięzcy (miejsca 1-3) wchodzą za darmo.</strong
-				> Szczegóły - na stronach wydarzeń na Facebooku.
+					<!-- wchodzą za darmo. -->
+					Zwycięzcy (miejsca 1-3) otrzymają pamiątkowe nagrody.
+				</strong> Szczegóły - na stronach wydarzeń na Facebooku.
 			</p>
 
 			<div class="">

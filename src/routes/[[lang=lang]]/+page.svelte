@@ -46,7 +46,7 @@
 
 <!-- <Gallery /> -->
 
-<Faq />
+<!-- <Faq /> -->
 
 <Footer />
 
